@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
     <sys_db_object action="INSERT_OR_UPDATE">
-        <access/>
+        <access>public</access>
         <actions_access>true</actions_access>
         <alter_access>true</alter_access>
         <caller_access/>
@@ -24,14 +24,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-03-17 04:11:57</sys_created_on>
         <sys_id>caa7c72f83e3f6909bac5630ceaad39d</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name>Demo App Demo Table</sys_name>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Demo Table</sys_name>
         <sys_package display_value="Demo App" source="x_1831373_demo_app">b9678beb83e3f6909bac5630ceaad302</sys_package>
         <sys_policy/>
         <sys_scope display_value="Demo App">b9678beb83e3f6909bac5630ceaad302</sys_scope>
         <sys_update_name>sys_db_object_caa7c72f83e3f6909bac5630ceaad39d</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-17 04:11:57</sys_updated_on>
+        <sys_updated_on>2026-03-17 10:33:01</sys_updated_on>
         <update_access>true</update_access>
         <user_role/>
         <ws_access>true</ws_access>
